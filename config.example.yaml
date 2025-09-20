@@ -1,0 +1,32 @@
+# Example configuration for the CEX second-tick collector
+poll_interval: 1.0
+storage:
+  backend: csv
+  options:
+    directory: ./data
+exchanges:
+  mexc:
+    symbols:
+      - BTC/USDT
+      - ETH/USDT
+  bybit:
+    symbols:
+      - BTC/USDT
+    params:
+      options:
+        defaultType: swap
+  bitget:
+    symbols:
+      - BTC/USDT
+  coinex:
+    symbols:
+      - BTC/USDT
+  xt:
+    symbols:
+      - BTC/USDT
+  bingx:
+    symbols:
+      - BTC/USDT
+  gateio:
+    symbols:
+      - BTC/USDT
